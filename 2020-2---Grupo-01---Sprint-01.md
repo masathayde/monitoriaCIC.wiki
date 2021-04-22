@@ -14,9 +14,7 @@
 1. Filtrar lista de disciplinas importadas do site de matrícula
 1. Adicionar disciplinas importadas do site de matrícula ao banco de dados
 1. Adicionar todas as disciplinas importadas do site de matrícula ao banco de dados
-1. Inverter marc
-***
-ação das caixas na página de importação de disciplinas
+1. Inverter marcação das caixas na página de importação de disciplinas
 1. Importar uma lista de professores importada do site SIGAA
 
 ## Política de branching
